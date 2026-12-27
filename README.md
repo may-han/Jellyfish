@@ -23,9 +23,10 @@ We don't use the wireless functionality of Pico 2 W in this project so we could 
 
 ## Power
 To reduce the initial power consumption when the jellyfish is plugged in, we keep the WS2812 LEDs off for the first second and limit their brightness to 50%.
-My inexpensive USB measuring device (KEWEISI V20) recorded a consumption of 14 mAh over 10 minutes. For my 2600 mAh 18650 Li-ion cell, this would mathematically translate to a runtime of approximately 30 hours.
-In noisy environments, it will be more.
 Note: This is not a hard current limit! If you're using a power bank, make sure it can supply enough current.
+My inexpensive USB measuring device (KEWEISI V20) recorded a consumption of 49 mAh over 10 minutes. For my 2600 mAh 18650 Li-ion cell, this would mathematically translate to a runtime of approximately 7 hours.
+(Approx. 15-20% loss due to the step-up converter. 3,7->5V)
+The louder, the more (energy-)hungry. ;)
 That said, I'm using one of the cheapest single-cell power banks myself, and it works just fine. So don't worry too much!
 The 50% brightness limit is primarily intended to extend battery life. If you don't need this restriction, you can change it in jell_led.cpp.
 
